@@ -1,0 +1,18 @@
+
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Checking Node.js version"
+      - node --version
+
+  build:
+    commands:
+      - echo "Preparing application for deployment"
+      - ls -la
+
+artifacts:
+  files:
+    - '**/*'
+  discard-paths: no
