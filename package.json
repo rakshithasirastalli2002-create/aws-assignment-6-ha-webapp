@@ -1,0 +1,11 @@
+
+{
+  "name": "aws-assignment-6-ha-webapp",
+  "version": "1.0.0",
+  "description": "Highly Available AWS Web Application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {}
+}
